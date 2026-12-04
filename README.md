@@ -141,6 +141,11 @@ sudo make install
 
 - `SCH_BUILD_BSD`: If ON, build the library without its GPL components (Default: OFF)
 
+The library requires a C++20-capable compiler and CMake 3.22 or newer. The
+exported CMake target propagates the C++20 requirement to consumers.
+Consumers previously compiling against sch-core as C++17 must enable C++20;
+no public declarations or runtime algorithms were changed by this migration.
+
 Indentation
 ------------
 

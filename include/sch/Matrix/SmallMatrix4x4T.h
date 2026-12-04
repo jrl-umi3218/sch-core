@@ -18,7 +18,7 @@ struct Matrix4x4T
   T m[16];
 
   /*! Defaut constructor. */
-  Matrix4x4T<T>()
+  Matrix4x4T()
   {
     m[0] = 0.0;
     m[1] = 0.0;
@@ -39,20 +39,20 @@ struct Matrix4x4T
   }
 
   /*! Constructor form a scalar */
-  Matrix4x4T<T>(const T x)
+  Matrix4x4T(const T x)
   {
     for(int i = 0; i < 16; m[i++] = x);
   }
 
   /*! Copy constructor */
-  Matrix4x4T<T>(const struct Matrix4x4T<T> & v)
+  Matrix4x4T(const struct Matrix4x4T<T> & v)
   {
     for(int i = 0; i < 16; i++) m[i] = v.m[i];
   }
 
   /*! Hybrid copy constructor */
   template<typename T2>
-  Matrix4x4T<T>(const struct Matrix4x4T<T2> & v)
+  Matrix4x4T(const struct Matrix4x4T<T2> & v)
   {
     for(int i = 0; i < 16; i++) m[i] = v.m[i];
   }
