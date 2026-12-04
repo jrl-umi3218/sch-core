@@ -91,7 +91,7 @@ void Polyhedron_algorithms::fillEdges()
 
     for(std::vector<PolyhedronEdge>::iterator j = triangleEdges.begin(); j != triangleEdges.end(); j++)
     {
-      if(!edgesSet.count(getEdgeKey(*j)))
+      if(!edgesSet.contains(getEdgeKey(*j)))
       {
         edges_.push_back(*j);
         edgesSet.insert(getEdgeKey(*j));
