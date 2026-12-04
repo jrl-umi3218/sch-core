@@ -59,8 +59,7 @@ addsourcegroup(SOURCES_STP_BV "STP-BV")
 add_library(sch-core SHARED ${SOURCES} ${HEADERS})
 target_compile_features(sch-core PUBLIC cxx_std_20)
 if(SCH_HAS_WERROR_TEMPLATE_ID_CDTOR)
-  target_compile_options(sch-core
-                         PRIVATE -Werror=template-id-cdtor)
+  target_compile_options(sch-core PRIVATE -Werror=template-id-cdtor)
 endif()
 target_include_directories(
   sch-core PUBLIC $<BUILD_INTERFACE:${PROJECT_INCLUDE_DIR}>
