@@ -31,7 +31,7 @@ public:
     m_w = 0.0;
   }
 
-  explicit Vector4T<T>(const T & x, const T & y, const T & z, const T & w) : m_x(x), m_y(y), m_z(z), m_w(w) {}
+  explicit Vector4T(const T & x, const T & y, const T & z, const T & w) : m_x(x), m_y(y), m_z(z), m_w(w) {}
 
   /*! \brief Assignement operator */
   inline Vector4T<T> operator=(const Vector4T<T> & v)

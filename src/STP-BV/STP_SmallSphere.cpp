@@ -1,6 +1,9 @@
+#include <algorithm>
 #include <iostream>
+#include <iterator>
 #include <map>
 #include <math.h>
+#include <ranges>
 #include <sch/STP-BV/STP_SmallSphere.h>
 
 using namespace sch;
@@ -54,10 +57,7 @@ const Scalar & STP_SmallSphere::getRadius() const
 
 void STP_SmallSphere::setVVR(const std::vector<STP_VVR> & vvr)
 {
-  for(std::vector<STP_VVR>::const_iterator it1 = vvr.begin(); it1 != vvr.end(); ++it1)
-  {
-    m_VVR.push_back(*it1);
-  }
+  std::ranges::copy(vvr, std::back_inserter(m_VVR));
 
   m_nextBV.resize(m_VVR.size());
 

@@ -51,7 +51,7 @@ jobs:
         compiler: ${{ matrix.compiler }}
         build-type: ${{ matrix.build-type }}
         options: -DSCH_BUILD_BSD:BOOL=${{ matrix.build-bsd }}
-        macos-options: -DCMAKE_CXX_STANDARD=11
+        macos-options: -DCMAKE_CXX_STANDARD=20
     - name: Upload documentation
       # Only run on master branch and for one configuration
       if: matrix.os == 'ubuntu-22.04' && matrix.build-type == 'RelWithDebInfo' && matrix.compiler == 'gcc' && matrix.build-bsd == 'OFF' && github.ref == 'refs/heads/master'

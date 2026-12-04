@@ -20,6 +20,8 @@ the Triangle and SphereApproxim structures and the PointsComparator functor
 /* Necessary includes and macro call for polymorph pointer serialization */
 #include <boost/serialization/export.hpp>
 
+#include <algorithm>
+#include <ranges>
 #include <sch/STP-BV/STP_BigSphere.h>
 #include <sch/STP-BV/STP_SmallSphere.h>
 #include <sch/STP-BV/STP_Torus.h>
@@ -798,10 +800,7 @@ void STP_BV::addPatch(STP_Feature * patch)
 Point3 STP_BV::computeCenter(const std::vector<Point3> & points)
 {
   Point3 res(Scalar(0), Scalar(0), Scalar(0));
-  for(std::vector<Point3>::const_iterator it = points.begin(); it != points.end(); ++it)
-  {
-    res += *it;
-  }
+  std::ranges::for_each(points, [&res](const Point3 & point) { res += point; });
   res /= static_cast<double>(points.size());
 
   return res;
