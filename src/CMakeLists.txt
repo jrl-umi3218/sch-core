@@ -4,7 +4,6 @@
 # ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 # --- sources ---
-
 include(${PROJECT_INCLUDE_DIR}/sch/SourcesLib.cmake)
 
 # --- def, cflags and link flags ---
@@ -53,6 +52,7 @@ set(SOURCES_STP_BV
 addsourcegroup(SOURCES_STP_BV "STP-BV")
 
 add_library(sch-core SHARED ${SOURCES} ${HEADERS})
+target_compile_features(sch-core PUBLIC cxx_std_11)
 target_include_directories(
   sch-core PUBLIC $<BUILD_INTERFACE:${PROJECT_INCLUDE_DIR}>
                   $<INSTALL_INTERFACE:${include_install_destination}>)
