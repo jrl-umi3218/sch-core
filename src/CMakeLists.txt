@@ -5,6 +5,10 @@
 
 # --- sources ---
 
+include(CheckCXXCompilerFlag)
+check_cxx_compiler_flag("-Werror=template-id-cdtor"
+                        SCH_HAS_WERROR_TEMPLATE_ID_CDTOR)
+
 include(${PROJECT_INCLUDE_DIR}/sch/SourcesLib.cmake)
 
 # --- def, cflags and link flags ---
@@ -54,11 +58,10 @@ addsourcegroup(SOURCES_STP_BV "STP-BV")
 
 add_library(sch-core SHARED ${SOURCES} ${HEADERS})
 target_compile_features(sch-core PUBLIC cxx_std_20)
-target_compile_options(
-  sch-core
-  PUBLIC
-    $<$<COMPILE_LANG_AND_ID:CXX,GNU,Clang,AppleClang>:-Werror=template-id-cdtor>
-)
+if(SCH_HAS_WERROR_TEMPLATE_ID_CDTOR)
+  target_compile_options(sch-core
+                         PRIVATE -Werror=template-id-cdtor)
+endif()
 target_include_directories(
   sch-core PUBLIC $<BUILD_INTERFACE:${PROJECT_INCLUDE_DIR}>
                   $<INSTALL_INTERFACE:${include_install_destination}>)
