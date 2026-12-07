@@ -7,6 +7,18 @@
     inputs:
     inputs.mc-rtc-nix.lib.mkFlakoboros inputs (
       { lib, ... }:
+      let
+        cppStandards = [
+          "11"
+          "17"
+          "20"
+        ];
+        mkCppOverlay = std: _final: prev: {
+          sch-core = prev.sch-core.overrideAttrs {
+            cmakeFlags = prev.sch-core.cmakeFlags ++ [ "-DCMAKE_CXX_STANDARD=${std}" ];
+          };
+        };
+      in
       {
         overrideAttrs.sch-core =
           { drv-prev, pkgs-final, ... }:
@@ -14,6 +26,7 @@
             src = lib.cleanSource ./.;
             nativeBuildInputs = drv-prev.nativeBuildInputs ++ [ pkgs-final.jrl-cmakemodules ];
           };
+        extends = lib.foldl' (acc: std: acc // { "cpp${std}" = mkCppOverlay std; }) { } cppStandards;
       }
     );
 }
