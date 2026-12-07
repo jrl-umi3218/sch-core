@@ -30,7 +30,7 @@ struct Matrix3x3T
   }
 
   /*! Defaut constructor. */
-  explicit Matrix3x3T<T>()
+  explicit Matrix3x3T()
   {
     m[0] = 0.0;
     m[1] = 0.0;
@@ -44,7 +44,7 @@ struct Matrix3x3T
   }
 
   /*! Constructor from a pointer */
-  explicit Matrix3x3T<T>(const T * const x)
+  explicit Matrix3x3T(const T * const x)
   {
     m[0] = x[0];
     m[1] = x[1];
@@ -58,7 +58,7 @@ struct Matrix3x3T
   }
 
   /*! Constructor from a scalar */
-  explicit Matrix3x3T<T>(const T & x)
+  explicit Matrix3x3T(const T & x)
   {
     m[0] = x;
     m[1] = x;
@@ -72,15 +72,15 @@ struct Matrix3x3T
   }
 
   /*! Constructor from 9 scalar */
-  explicit Matrix3x3T<T>(const T x0,
-                         const T x1,
-                         const T x2,
-                         const T x3,
-                         const T x4,
-                         const T x5,
-                         const T x6,
-                         const T x7,
-                         const T x8)
+  explicit Matrix3x3T(const T x0,
+                      const T x1,
+                      const T x2,
+                      const T x3,
+                      const T x4,
+                      const T x5,
+                      const T x6,
+                      const T x7,
+                      const T x8)
   {
     m[0] = x0;
     m[1] = x1;
@@ -94,7 +94,7 @@ struct Matrix3x3T
   }
 
   /*! Copy constructor */
-  Matrix3x3T<T>(const struct Matrix3x3T<T> & v)
+  Matrix3x3T(const struct Matrix3x3T<T> & v)
   {
     m[0] = v.m[0];
     m[1] = v.m[1];
@@ -124,7 +124,7 @@ struct Matrix3x3T
 
   /*! Hybrid copy constructor */
   template<typename T2>
-  Matrix3x3T<T>(const struct Matrix3x3T<T2> & v)
+  Matrix3x3T(const struct Matrix3x3T<T2> & v)
   {
     m[0] = v.m[0];
     m[1] = v.m[1];
@@ -139,7 +139,7 @@ struct Matrix3x3T
 
   /*! constructor taking three columns vector*/
   template<bool b>
-  explicit Matrix3x3T<T>(const Vector3T<T, b> V1, const Vector3T<T, b> V2, const Vector3T<T, b> V3)
+  explicit Matrix3x3T(const Vector3T<T, b> V1, const Vector3T<T, b> V2, const Vector3T<T, b> V3)
   {
     m[0] = V1[0];
     m[1] = V2[0];
@@ -153,7 +153,7 @@ struct Matrix3x3T
   }
 
   /*! quatrenion*/
-  explicit Matrix3x3T<T>(const QuaternionT<T> & q)
+  explicit Matrix3x3T(const QuaternionT<T> & q)
   {
     T q0 = q[0], q1 = q[1], q2 = q[2], q3 = q[3];
     T d = q0 * q0 + q1 * q1 + q2 * q2 + q3 * q3;
@@ -169,7 +169,7 @@ struct Matrix3x3T
   }
 
   /*! quatrenion*/
-  explicit Matrix3x3T<T>(const T & q0, const T & q1, const T & q2, const T & q3)
+  explicit Matrix3x3T(const T & q0, const T & q1, const T & q2, const T & q3)
   {
     T d = q0 * q0 + q1 * q1 + q2 * q2 + q3 * q3;
     assert(d != T(0.0));
@@ -192,7 +192,7 @@ struct Matrix3x3T
 
   /*! angle axis*/
   template<bool b>
-  explicit Matrix3x3T<T>(const T & angle, const Vector3T<T, b> & axis)
+  explicit Matrix3x3T(const T & angle, const Vector3T<T, b> & axis)
   {
     T sin_a = sin(angle / 2), cos_a = cos(angle / 2);
 
@@ -223,7 +223,7 @@ struct Matrix3x3T
 
   /*!Euler
    * ROLL PITCH YAW - AROUND X, Y THEN Z */
-  explicit Matrix3x3T<T>(const T & roll, const T & pitch, const T & yaw)
+  explicit Matrix3x3T(const T & roll, const T & pitch, const T & yaw)
   {
 
     T cy(cos(yaw));

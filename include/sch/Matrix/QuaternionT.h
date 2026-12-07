@@ -10,12 +10,12 @@ template<typename T>
 class QuaternionT : private Vector4T<T>
 {
 public:
-  QuaternionT<T>() {}
+  QuaternionT() {}
 
-  explicit QuaternionT<T>(const T & x, const T & y, const T & z, const T & w) : Vector4T<T>(x, y, z, w) {}
+  explicit QuaternionT(const T & x, const T & y, const T & z, const T & w) : Vector4T<T>(x, y, z, w) {}
 
   template<bool b>
-  explicit QuaternionT<T>(const Vector3T<T, b> & axis, const T & angle)
+  explicit QuaternionT(const Vector3T<T, b> & axis, const T & angle)
   {
     T d = axis.norm();
     T s = sin(angle * 0.5) / d;
