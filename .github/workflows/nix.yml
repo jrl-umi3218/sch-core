@@ -16,7 +16,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [ubuntu]
+        os: [ubuntu, macos]
         extends: ["", "pkgs-cpp11", "pkgs-cpp17", "pkgs-cpp20"]
     steps:
       - uses: actions/checkout@v7
