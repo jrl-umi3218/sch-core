@@ -19,7 +19,7 @@ jobs:
         os: [ubuntu]
         extends: ["", "pkgs-cpp11", "pkgs-cpp17", "pkgs-cpp20"]
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: cachix/install-nix-action@v31
       - uses: cachix/cachix-action@v17
         with:
