@@ -14,4 +14,3 @@ merge_protections:
           - author = mc-rtc-nixpkgs-flake-updater[bot]
           - author = github-actions[bot]
           - author = pre-commit-ci[bot]
-
