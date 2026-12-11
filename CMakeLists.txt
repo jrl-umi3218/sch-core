@@ -4,65 +4,48 @@ if(NOT DEFINED CMAKE_CXX_STANDARD)
 endif()
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
-if(POLICY CMP0048)
-  cmake_policy(SET CMP0048 NEW)
-endif()
 set(CXX_DISABLE_WERROR True)
+project(
+  sch-core
+  VERSION 1.4.5
+  DESCRIPTION "Implementation of the Sphere-Torus Patches Bounding Volumes"
+  HOMEPAGE_URL "http://idh.lirmm.fr/projects/stpbv"
+  LANGUAGES CXX)
 
-# ----------------------------------------------------------------
-# --- Project declaration ----------------------------------------
-# ----------------------------------------------------------------
+include(cmake/get-jrl-cmakemodules.cmake)
+jrl_configure_defaults()
 
-set(PROJECT_NAME sch-core)
-set(PROJECT_DESCRIPTION
-    "Implementation of the Sphere-Torus Patches Bounding Volumes")
-set(PROJECT_CONTACT pierre.gergondet@gmail.com)
-set(PROJECT_URL "http://idh.lirmm.fr/projects/stpbv")
 set(PROJECT_INCLUDE_DIR "${CMAKE_CURRENT_SOURCE_DIR}/include")
-if(NOT DEFINED PROJECT_DEBUG_POSTFIX)
-  set(PROJECT_DEBUG_POSTFIX "_d")
-endif()
-
-set(PROJECT_VERSION 1.4.5)
-set(PROJECT_USE_CMAKE_EXPORT TRUE)
-
-# Check if the submodule cmake have been initialized
-set(JRL_CMAKE_MODULES "${CMAKE_CURRENT_LIST_DIR}/cmake")
-if(EXISTS "${JRL_CMAKE_MODULES}/base.cmake")
-  message(STATUS "JRL cmakemodules found in 'cmake/' git submodule")
-else()
-  find_package(jrl-cmakemodules QUIET CONFIG)
-  if(jrl-cmakemodules_FOUND)
-    get_property(
-      JRL_CMAKE_MODULES
-      TARGET jrl-cmakemodules::jrl-cmakemodules
-      PROPERTY INTERFACE_INCLUDE_DIRECTORIES)
-    message(STATUS "JRL cmakemodules found on system at ${JRL_CMAKE_MODULES}")
-  else()
-    message(STATUS "JRL cmakemodules not found. Let's fetch it.")
-    include(FetchContent)
-    FetchContent_Declare(
-      "jrl-cmakemodules"
-      GIT_REPOSITORY "https://github.com/jrl-umi3218/jrl-cmakemodules.git")
-    FetchContent_MakeAvailable("jrl-cmakemodules")
-    FetchContent_GetProperties("jrl-cmakemodules" SOURCE_DIR JRL_CMAKE_MODULES)
-  endif()
-endif()
-include(${JRL_CMAKE_MODULES}/base.cmake)
-include(${JRL_CMAKE_MODULES}/cpack.cmake)
-include(${JRL_CMAKE_MODULES}/msvc-specific.cmake)
-
-project(sch-core CXX)
 
 # We add a recent version of FindBoost.cmake in our path
 list(APPEND CMAKE_MODULE_PATH ${PROJECT_SOURCE_DIR}/CMakeModules)
 
 # Search for dependencies. Boost
-add_project_dependency(Boost REQUIRED COMPONENTS serialization)
+jrl_find_package(
+  Boost
+  REQUIRED
+  COMPONENTS
+  serialization
+  EXPECTED_TARGETS
+  Boost::serialization
+  Boost::disable_autolinking)
 
-option(SCH_BUILD_BSD "Build without GPL components." OFF)
-
-option(ENABLE_SIGFPE "Enable floating-point exceptions" OFF)
+jrl_option(BUILD_TESTING "Build unit tests." ON)
+jrl_option(BUILD_DOCUMENTATION "Whether doxygen documentation should be built"
+           OFF)
+jrl_option(
+  INSTALL_DOCUMENTATION
+  "Generate and install the doxygen documentation"
+  OFF
+  CONDITION
+  BUILD_DOCUMENTATION
+  FALLBACK
+  OFF)
+jrl_option(SCH_BUILD_BSD "Build without GPL components." OFF)
+jrl_option(ENABLE_SIGFPE "Enable floating-point exceptions" OFF)
+if(BUILD_DOCUMENTATION)
+  jrl_find_package(Doxygen REQUIRED COMPONENTS dot)
+endif()
 if(ENABLE_SIGFPE)
   if(NOT WIN32)
     add_definitions(-DENABLE_SIGFPE)
@@ -77,8 +60,24 @@ endif(MSVC)
 
 add_subdirectory(src)
 add_subdirectory(examples)
-if(${BUILD_TESTING})
+if(BUILD_TESTING)
+  enable_testing()
   add_subdirectory(tests)
 endif()
 
-pkg_config_append_libs(sch-core)
+if(BUILD_DOCUMENTATION)
+  set(DOXYGEN_OUTPUT_DIRECTORY "${CMAKE_BINARY_DIR}/share/doc/sch-core/doxygen")
+  set(DOXYGEN_USE_MDFILE_AS_MAINPAGE "${CMAKE_CURRENT_SOURCE_DIR}/README.md")
+  doxygen_add_docs(doc "${PROJECT_SOURCE_DIR}" ALL
+                   COMMENT "Generating API documentation with Doxygen")
+
+  if(INSTALL_DOCUMENTATION)
+    install(
+      DIRECTORY "${CMAKE_BINARY_DIR}/share/doc/sch-core/doxygen/html"
+      DESTINATION "share/doc/sch-core/doxygen"
+      COMPONENT doc)
+  endif()
+endif()
+
+jrl_export_package()
+jrl_print_options_summary()
