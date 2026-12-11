@@ -73,6 +73,50 @@ set_target_properties(
 # Targets: * <prefix>/lib/libbar.a * <prefix>/lib/libbaz.a * header location
 # after install: <prefix>/include/foo/Bar.hpp * headers can be included by C++
 # code `#include <foo/Bar.hpp>`
-jrl_target_headers(sch-core PUBLIC HEADERS ${HEADERS} BASE_DIRS
-                   ${PROJECT_INCLUDE_DIR})
+jrl_target_headers(
+  sch-core
+  PUBLIC
+  HEADERS
+  ${PROJECT_SOURCE_DIR}/include/sch/sch_api.h
+  ${PROJECT_SOURCE_DIR}/include/sch/CD/CD_Pair.h
+  ${PROJECT_SOURCE_DIR}/include/sch/CD/CD_Scene.h
+  ${PROJECT_SOURCE_DIR}/include/sch/CD/CD_SimplexEnhanced.h
+  ${PROJECT_SOURCE_DIR}/include/sch/CD/CD_Simplex.h
+  ${PROJECT_SOURCE_DIR}/include/sch/CD/GJK.h
+  ${PROJECT_SOURCE_DIR}/include/sch/CD/CD_SimplexEnhanced.hxx
+  ${PROJECT_SOURCE_DIR}/include/sch/CD/CD_Simplex.hxx
+  ${PROJECT_SOURCE_DIR}/include/sch/CD_Penetration/CD_Depth.h
+  ${PROJECT_SOURCE_DIR}/include/sch/File_Parsing/SimplestParsing.h
+  ${PROJECT_SOURCE_DIR}/include/sch/Matrix/QuaternionT.h
+  ${PROJECT_SOURCE_DIR}/include/sch/Matrix/SCH_Types.h
+  ${PROJECT_SOURCE_DIR}/include/sch/Matrix/SmallMatrix3x3T.h
+  ${PROJECT_SOURCE_DIR}/include/sch/Matrix/SmallMatrix4x4T.h
+  ${PROJECT_SOURCE_DIR}/include/sch/Matrix/SmallVector3T.h
+  ${PROJECT_SOURCE_DIR}/include/sch/Matrix/SmallVector4T.h
+  ${PROJECT_SOURCE_DIR}/include/sch/S_Object/S_Box.h
+  ${PROJECT_SOURCE_DIR}/include/sch/S_Object/S_Object.h
+  ${PROJECT_SOURCE_DIR}/include/sch/S_Object/S_ObjectNonNormalized.h
+  ${PROJECT_SOURCE_DIR}/include/sch/S_Object/S_ObjectNormalized.h
+  ${PROJECT_SOURCE_DIR}/include/sch/S_Object/S_Sphere.h
+  ${PROJECT_SOURCE_DIR}/include/sch/S_Object/S_Superellipsoid.h
+  ${PROJECT_SOURCE_DIR}/include/sch/S_Object/S_Object.hxx
+  ${PROJECT_SOURCE_DIR}/include/sch/S_Object/S_ObjectNonNormalized.hxx
+  ${PROJECT_SOURCE_DIR}/include/sch/S_Object/S_ObjectNormalized.hxx
+  ${PROJECT_SOURCE_DIR}/include/sch/S_Object/S_Point.h
+  ${PROJECT_SOURCE_DIR}/include/sch/S_Object/S_Capsule.h
+  ${PROJECT_SOURCE_DIR}/include/sch/S_Object/S_Cone.h
+  ${PROJECT_SOURCE_DIR}/include/sch/S_Object/S_Cylinder.h
+  ${PROJECT_SOURCE_DIR}/include/sch/S_Polyhedron/Polyhedron_algorithms.h
+  ${PROJECT_SOURCE_DIR}/include/sch/S_Polyhedron/S_Polyhedron.h
+  ${PROJECT_SOURCE_DIR}/include/sch/S_Polyhedron/S_PolyhedronVertex.h
+  ${PROJECT_SOURCE_DIR}/include/sch/S_Polyhedron/S_PolyhedronVertex.hxx
+  ${PROJECT_SOURCE_DIR}/include/sch/STP-BV/STP_BigSphere.h
+  ${PROJECT_SOURCE_DIR}/include/sch/STP-BV/STP_BV.h
+  ${PROJECT_SOURCE_DIR}/include/sch/STP-BV/STP_BV_P.h
+  ${PROJECT_SOURCE_DIR}/include/sch/STP-BV/STP_Feature.h
+  ${PROJECT_SOURCE_DIR}/include/sch/STP-BV/STP_SmallSphere.h
+  ${PROJECT_SOURCE_DIR}/include/sch/STP-BV/STP_Torus.h
+  ${PROJECT_SOURCE_DIR}/include/sch/STP-BV/STP_Feature.hxx
+  BASE_DIRS
+  ${PROJECT_SOURCE_DIR}/include)
 jrl_add_export_component(NAME sch-core TARGETS sch-core)

@@ -29,6 +29,12 @@
 
           overrideAttrs.sch-core =
             { drv-prev, pkgs-final, ... }:
+            let
+              fontconfigFile = pkgs-final.runCommand "sch-core-fontconfig" { } ''
+                sed 's#/var/cache/fontconfig#/tmp/sch-core-fontconfig/system#' \
+                  ${pkgs-final.fontconfig.out}/etc/fonts/fonts.conf > $out
+              '';
+            in
             {
               outputs = [
                 "out"
@@ -51,6 +57,11 @@
                 pkgs-final.graphviz
               ];
               doCheck = true;
+              env.FONTCONFIG_FILE = fontconfigFile;
+              env.XDG_CACHE_HOME = "/tmp/sch-core-fontconfig";
+              preBuild = ''
+                mkdir -p "$XDG_CACHE_HOME/fontconfig" "$XDG_CACHE_HOME/system"
+              '';
             };
           extends = lib.foldl' (acc: std: acc // { "cpp${std}" = mkCppOverlay std; }) { } cppStandards;
         };
