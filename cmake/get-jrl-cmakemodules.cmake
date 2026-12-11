@@ -2,9 +2,7 @@
 
 set(JRL_CMAKEMODULES_USE_V2
     ON
-    CACHE BOOL
-    "Use jrl-cmakemodules v2"
-)
+    CACHE BOOL "Use jrl-cmakemodules v2")
 
 if(JRL_CMAKEMODULES_SOURCE_DIR)
   add_subdirectory("${JRL_CMAKEMODULES_SOURCE_DIR}" jrl-cmakemodules)
@@ -25,6 +23,5 @@ include(FetchContent)
 FetchContent_Declare(
   jrl-cmakemodules
   GIT_REPOSITORY https://github.com/jrl-umi3218/jrl-cmakemodules
-  GIT_TAG master
-)
+  GIT_TAG master)
 FetchContent_MakeAvailable(jrl-cmakemodules)
