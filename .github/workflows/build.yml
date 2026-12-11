@@ -55,13 +55,6 @@ jobs:
         build-type: ${{ matrix.build-type }}
         options: -DSCH_BUILD_BSD:BOOL=${{ matrix.build-bsd }}
         macos-options: -DCMAKE_CXX_STANDARD=20
-    - name: Upload documentation
-      # Only run on master branch and for one configuration
-      if: matrix.os == 'ubuntu-22.04' && matrix.build-type == 'RelWithDebInfo' && matrix.compiler == 'gcc' && matrix.build-bsd == 'OFF' && github.ref == 'refs/heads/master'
-      uses: jrl-umi3218/github-actions/upload-documentation@master
-      with:
-        GH_USER: gergondet
-        GH_PAGES_TOKEN: ${{ secrets.GH_PAGES_TOKEN }}
     - name: Slack Notification
       if: failure()
       uses: archive/github-actions-slack@master

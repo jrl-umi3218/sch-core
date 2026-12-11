@@ -30,6 +30,7 @@
           overrideAttrs.sch-core =
             { drv-prev, pkgs-final, ... }:
             {
+              outputs = [ "out" "doc" ];
               dontWrapQtApps = true; # XXX
               src = lib.cleanSource ./.;
               buildInputs = (drv-prev.buildInputs or [ ]) ++ [
@@ -39,6 +40,12 @@
               cmakeFlags = (drv-prev.cmakeFlags or [ ]) ++ [
                 "-DSCH_SHARED_TESTS_SOURCE_DIR=${pkgs-final.sch-shared-tests}"
                 (lib.cmakeBool "BUILD_TESTING" true)
+                (lib.cmakeBool "BUILD_DOCUMENTATION" true)
+                (lib.cmakeBool "INSTALL_DOCUMENTATION" true)
+              ];
+              nativeBuildInputs = (drv-prev.nativeBuildInputs or [ ]) ++ [
+                pkgs-final.doxygen
+                pkgs-final.graphviz
               ];
               doCheck = true;
             };
