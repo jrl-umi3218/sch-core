@@ -30,13 +30,13 @@ jobs:
       - run: nix build -L ".#${{ matrix.extends }}"
       - name: Build documentation
         if: matrix.os == 'ubuntu' && matrix.extends == ''
-        run: nix build -L .#sch-core
+        run: nix build -L .#sch-core.doc
       - name: Deploy documentation
         if: matrix.os == 'ubuntu' && matrix.extends == '' && github.event_name == 'push'
         uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GH_PAGES_TOKEN }}
-          publish_dir: ./result/share/doc/sch-core/doxygen/html
+          publish_dir: ./result-doc/share/doc/sch-core/doxygen/html
   check:
     if: always()
     name: check-macos-linux-nix
