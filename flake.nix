@@ -24,7 +24,7 @@
           { drv-prev, pkgs-final, ... }:
           {
             src = lib.cleanSource ./.;
-            nativeBuildInputs = drv-prev.nativeBuildInputs ++ [ pkgs-final.jrl-cmakemodules ];
+            nativeBuildInputs = drv-prev.nativeBuildInputs ++ [ pkgs-final.jrl-cmakemodulesv2 ];
           };
         extends = lib.foldl' (acc: std: acc // { "cpp${std}" = mkCppOverlay std; }) { } cppStandards;
       }

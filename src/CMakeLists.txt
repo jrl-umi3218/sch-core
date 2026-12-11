@@ -55,7 +55,7 @@ add_library(sch-core SHARED ${SOURCES} ${HEADERS})
 target_compile_features(sch-core PUBLIC cxx_std_11)
 target_include_directories(
   sch-core PUBLIC $<BUILD_INTERFACE:${PROJECT_INCLUDE_DIR}>
-                  $<INSTALL_INTERFACE:${include_install_destination}>)
+                  $<INSTALL_INTERFACE:include>)
 target_link_libraries(sch-core PUBLIC Boost::serialization
                                       Boost::disable_autolinking)
 if(${SCH_BUILD_BSD})
@@ -71,12 +71,6 @@ set_target_properties(
 # Targets: * <prefix>/lib/libbar.a * <prefix>/lib/libbaz.a * header location
 # after install: <prefix>/include/foo/Bar.hpp * headers can be included by C++
 # code `#include <foo/Bar.hpp>`
-install(
-  TARGETS sch-core
-  EXPORT "${TARGETS_EXPORT_NAME}"
-  LIBRARY DESTINATION "${CMAKE_INSTALL_LIBDIR}"
-  ARCHIVE DESTINATION "${CMAKE_INSTALL_LIBDIR}"
-  RUNTIME DESTINATION "${CMAKE_INSTALL_BINDIR}"
-  INCLUDES
-  DESTINATION "${INCLUDE_INSTALL_DIR}")
-install(FILES ${HEADERS} DESTINATION ${INCLUDE_INSTALL_DESTINATION})
+jrl_target_headers(sch-core PUBLIC HEADERS ${HEADERS} BASE_DIRS
+                   ${PROJECT_INCLUDE_DIR})
+jrl_add_export_component(NAME sch-core TARGETS sch-core)
