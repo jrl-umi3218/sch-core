@@ -30,7 +30,10 @@
           overrideAttrs.sch-core =
             { drv-prev, pkgs-final, ... }:
             {
-              outputs = [ "out" "doc" ];
+              outputs = [
+                "out"
+                "doc"
+              ];
               dontWrapQtApps = true; # XXX
               src = lib.cleanSource ./.;
               buildInputs = (drv-prev.buildInputs or [ ]) ++ [
