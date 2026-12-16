@@ -1,0 +1,24 @@
+<map id="sch::CD_Pair" name="sch::CD_Pair">
+<area shape="rect" id="Node000001" title=" " alt="" coords="1077,232,1178,259"/>
+<area shape="rect" id="Node000002" href="$classsch_1_1S__Object.html" title=" " alt="" coords="501,146,610,174"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="624,145,644,143,694,140,743,143,902,152,970,164,1054,192,1086,209,1113,231,1107,231,1083,214,1052,197,969,169,901,157,743,148,694,145,645,148,626,150"/>
+<area shape="rect" id="Node000009" href="$classsch_1_1CD__Depth.html" title=" " alt="" coords="805,193,922,221"/>
+<area shape="poly" id="edge13_Node000009_Node000002" title=" " alt="" coords="603,177,645,190,728,202,807,207,802,208,728,207,644,195,603,183"/>
+<area shape="rect" id="Node000003" href="$structsch_1_1__TimeStamp.html" title=" " alt="" coords="234,81,367,109"/>
+<area shape="poly" id="edge7_Node000001_Node000003" title=" " alt="" coords="382,76,498,59,644,50,724,51,804,58,884,71,961,92,988,104,1014,120,1060,158,1095,198,1119,232,1114,230,1091,201,1056,162,1011,124,986,109,959,97,883,76,804,63,723,57,645,56,499,65,384,81"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="382,107,467,127,519,145,514,146,466,132,383,112"/>
+<area shape="rect" id="Node000004" href="$structCD__Matrix_1_1Matrix3x3T.html" title=" " alt="" coords="215,138,386,182"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="401,158,503,159,498,161,403,163"/>
+<area shape="rect" id="Node000005" href="$structCD__Matrix_1_1Vector3T.html" title=" " alt="" coords="224,272,378,317"/>
+<area shape="poly" id="edge6_Node000001_Node000005" title=" " alt="" coords="393,291,556,286,742,278,927,263,1079,250,1074,251,928,268,743,283,556,292,394,296"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="357,262,529,173,525,176,360,267"/>
+<area shape="rect" id="Node000007" href="$classsch_1_1CD__Simplex.html" title=" " alt="" coords="490,449,621,477"/>
+<area shape="poly" id="edge9_Node000007_Node000005" title=" " alt="" coords="314,329,329,366,349,405,376,442,412,470,436,479,462,482,510,477,515,477,462,487,435,484,409,475,373,446,345,408,324,369,311,334"/>
+<area shape="rect" id="Node000006" href="$structCD__Matrix_1_1Norm.html" title=" " alt="" coords="5,272,166,317"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="180,292,225,294,221,296,182,297"/>
+<area shape="poly" id="edge8_Node000001_Node000007" title=" " alt="" coords="636,443,644,441,734,428,806,422,875,410,914,399,959,381,1007,353,1051,319,1112,261,1117,259,1055,323,1010,358,961,385,916,404,876,416,806,427,735,433,645,447,636,449"/>
+<area shape="rect" id="Node000008" href="$classsch_1_1CD__SimplexEnhanced.html" title=" " alt="" coords="767,449,960,477"/>
+<area shape="poly" id="edge11_Node000008_Node000007" title=" " alt="" coords="636,460,769,463,764,463,637,465"/>
+<area shape="poly" id="edge10_Node000001_Node000008" title=" " alt="" coords="975,470,1015,462,1051,443,1071,424,1087,400,1109,348,1120,297,1124,261,1128,258,1125,298,1114,350,1092,403,1075,427,1055,447,1017,467,976,475"/>
+<area shape="poly" id="edge12_Node000001_Node000009" title=" " alt="" coords="937,215,1079,238,1074,238,937,220"/>
+</map>

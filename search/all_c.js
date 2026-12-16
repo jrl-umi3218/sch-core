@@ -1,0 +1,9 @@
+var searchData=
+[
+  ['l_5fsupport_0',['l_Support',['../classsch_1_1S__Box.html#aa7dac0cede3d34c9950f743b8e681acc',1,'sch::S_Box::l_Support()'],['../classsch_1_1S__Capsule.html#a1d2a3895dc1664054270c851f8bbab50',1,'sch::S_Capsule::l_Support()'],['../classsch_1_1S__Cone.html#a8a5db1a2d7d3841c00cf7144bb380f06',1,'sch::S_Cone::l_Support()'],['../classsch_1_1S__Cylinder.html#ae863cf5c3215cbc89172165af208acc7',1,'sch::S_Cylinder::l_Support()'],['../classsch_1_1S__Object.html#a9e8b81c26e80d77eea72d5ee9968123b',1,'sch::S_Object::l_Support()'],['../classsch_1_1S__Point.html#a2e22a4add35022d0218977967a8b6fb2',1,'sch::S_Point::l_Support()'],['../classsch_1_1S__Sphere.html#adf8183e846c456c7675a8c264b4db4c0',1,'sch::S_Sphere::l_Support()'],['../classsch_1_1S__Superellipsoid.html#a7c622b28ec2f1e8e05dab52c9af86d1a',1,'sch::S_Superellipsoid::l_Support()'],['../classsch_1_1S__Polyhedron.html#af3ce7bb48e0977fbdf400e358ebb888a',1,'sch::S_Polyhedron::l_Support()'],['../classsch_1_1STP__BV.html#a428587ff08577fb55ed6212eb3e5f9f6',1,'sch::STP_BV::l_Support()'],['../classsch_1_1STP__BV__P.html#a333ccd70171689c241c6d00ac27fdc06',1,'sch::STP_BV_P::l_Support()']]],
+  ['license_1',['License',['../index.html#autotoc_md1',1,'']]],
+  ['load_2',['load',['../classFileParsing_1_1SimplestParsing.html#a06a81505dfe3b90d1cdbb76ff02d8417',1,'FileParsing::SimplestParsing']]],
+  ['loadfrombinary_3',['loadFromBinary',['../classsch_1_1S__Polyhedron.html#abae72e918dddd52e525c24862c55360c',1,'sch::S_Polyhedron::loadFromBinary()'],['../classsch_1_1STP__BV.html#ac0a79c014eddd1cc77559ef155729543',1,'sch::STP_BV::loadFromBinary(const std::string &amp;filename)']]],
+  ['loadtreefromfile_4',['loadTreeFromFile',['../classsch_1_1STP__BV.html#aceb8a86b72e7183b137cdd38e25aa922',1,'sch::STP_BV']]],
+  ['lts_2022_2004_2024_2004_2026_2004_5',['Ubuntu LTS (22.04, 24.04, 26.04)',['../index.html#autotoc_md7',1,'']]]
+];

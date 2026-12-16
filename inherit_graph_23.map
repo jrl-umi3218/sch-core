@@ -1,0 +1,7 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" title=" " alt="" coords="5,32,91,60"/>
+<area shape="rect" id="Node000001" href="$classconanfile_1_1SCHCoreConan.html" title=" " alt="" coords="152,5,334,33"/>
+<area shape="poly" id="edge9_Node000000_Node000001" title=" " alt="" coords="105,35,154,31,149,33,106,41"/>
+<area shape="rect" id="Node000002" href="$classconanfile_1_1SCHCoreTestConan.html" title=" " alt="" coords="139,57,347,85"/>
+<area shape="poly" id="edge10_Node000000_Node000002" title=" " alt="" coords="106,51,141,57,136,58,106,56"/>
+</map>

@@ -1,0 +1,5 @@
+<map id="sch::STP_SmallSphere" name="sch::STP_SmallSphere">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,81,170,109"/>
+<area shape="rect" id="Node000002" href="$classsch_1_1STP__Feature.html" title=" " alt="" coords="22,5,153,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="89,47,90,82,85,80,86,51"/>
+</map>

@@ -1,0 +1,12 @@
+<map id="sch::STP_BigSphere" name="sch::STP_BigSphere">
+<area shape="rect" id="Node000001" title=" " alt="" coords="110,362,258,390"/>
+<area shape="rect" id="Node000002" href="$classsch_1_1STP__Feature.html" title=" " alt="" coords="5,217,137,245"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="92,255,176,361,171,363,89,259"/>
+<area shape="rect" id="Node000003" href="$structCD__Matrix_1_1Vector3T.html" title=" " alt="" coords="128,99,283,144"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="203,157,199,217,188,363,183,361,194,217,201,162"/>
+<area shape="rect" id="Node000005" href="$structsch_1_1s__STP__VVR.html" title=" " alt="" coords="277,217,401,245"/>
+<area shape="poly" id="edge5_Node000005_Node000003" title=" " alt="" coords="245,151,325,216,320,217,244,157"/>
+<area shape="rect" id="Node000004" href="$structCD__Matrix_1_1Norm.html" title=" " alt="" coords="126,5,286,50"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="207,63,208,100,203,98,205,68"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="316,255,200,364,197,360,311,255"/>
+</map>
