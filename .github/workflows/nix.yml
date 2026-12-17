@@ -31,12 +31,14 @@ jobs:
       - name: Build documentation
         if: matrix.os == 'ubuntu' && matrix.extends == ''
         run: nix build -L .#sch-core.doc
-      - name: Deploy documentation
-        if: matrix.os == 'ubuntu' && matrix.extends == '' && github.event_name == 'push'
+      - name: Deploy Doxygen to GitHub Pages
+        # Only run on master branch and for one configuration
+        if: matrix.os == 'ubuntu-latest' && matrix.extends == '' && github.ref == 'refs/heads/master'
         uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GH_PAGES_TOKEN }}
           publish_dir: ./result-doc/share/doc/sch-core/doxygen/html
+          destination_dir: doxygen/HEAD
   check:
     if: always()
     name: check-macos-linux-nix
