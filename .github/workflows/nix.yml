@@ -42,6 +42,7 @@ jobs:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: ./result-doc/share/doc/sch-core/doxygen/html
           destination_dir: doxygen/HEAD
+          allow_empty_commit: true
   check:
     if: always()
     name: check-macos-linux-nix
