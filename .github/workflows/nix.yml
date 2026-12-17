@@ -13,11 +13,11 @@ concurrency:
 
 jobs:
   nix:
-    runs-on: "${{ matrix.os }}-latest"
+    runs-on: "${{ matrix.os }}"
     strategy:
       fail-fast: false
       matrix:
-        os: [ubuntu, macos]
+        os: [ubuntu-latest, macos-latest]
         extends: ["", "pkgs-cpp11", "pkgs-cpp17", "pkgs-cpp20"]
     steps:
       - uses: actions/checkout@v7
