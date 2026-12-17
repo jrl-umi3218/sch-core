@@ -1,7 +1,0 @@
-<map id="sch::S_Sphere" name="sch::S_Sphere">
-<area shape="rect" id="Node000001" title=" " alt="" coords="41,157,153,184"/>
-<area shape="rect" id="Node000002" href="$classsch_1_1S__ObjectNormalized.html" title=" " alt="" coords="5,81,189,109"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="99,123,99,157,95,155,95,126"/>
-<area shape="rect" id="Node000003" href="$classsch_1_1S__Object.html" title=" " alt="" coords="43,5,151,33"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="98,46,100,81,94,80,96,51"/>
-</map>

@@ -1,4 +1,0 @@
-var dir_3083c790a7269bc4890133b3f9698c64 =
-[
-    [ "sch", "dir_ba0054f963407f050dd660b38580aff1.html", "dir_ba0054f963407f050dd660b38580aff1" ]
-];

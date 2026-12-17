@@ -1,7 +1,0 @@
-<map id="sch::s_PointsComparator" name="sch::s_PointsComparator">
-<area shape="rect" id="Node000001" title="Functor." alt="" coords="5,217,188,245"/>
-<area shape="rect" id="Node000002" href="$structCD__Matrix_1_1Vector3T.html" title=" " alt="" coords="19,99,174,144"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="99,158,99,217,94,216,94,161"/>
-<area shape="rect" id="Node000003" href="$structCD__Matrix_1_1Norm.html" title=" " alt="" coords="16,5,177,50"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="97,63,99,99,94,98,96,68"/>
-</map>

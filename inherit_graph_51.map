@@ -1,9 +1,0 @@
-<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
-<area shape="rect" id="Node000000" href="$classsch_1_1STP__Feature.html" title=" " alt="" coords="5,57,137,85"/>
-<area shape="rect" id="Node000001" href="$classsch_1_1STP__BigSphere.html" title=" " alt="" coords="193,5,341,33"/>
-<area shape="poly" id="edge24_Node000000_Node000001" title=" " alt="" coords="139,50,214,32,209,35,141,55"/>
-<area shape="rect" id="Node000002" href="$classsch_1_1STP__SmallSphere.html" title=" " alt="" coords="185,57,349,85"/>
-<area shape="poly" id="edge25_Node000000_Node000002" title=" " alt="" coords="152,69,187,70,181,72,153,74"/>
-<area shape="rect" id="Node000003" href="$classsch_1_1STP__Torus.html" title=" " alt="" coords="209,109,325,137"/>
-<area shape="poly" id="edge26_Node000000_Node000003" title=" " alt="" coords="141,87,214,108,209,109,140,92"/>
-</map>

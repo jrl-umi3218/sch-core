@@ -1,9 +1,0 @@
-<map id="sch::Geometry" name="sch::Geometry">
-<area shape="rect" id="Node000001" title=" " alt="" coords="121,239,237,267"/>
-<area shape="rect" id="Node000002" href="$structCD__Matrix_1_1Vector3T.html" title=" " alt="" coords="8,99,163,144"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="111,154,172,238,167,239,108,159"/>
-<area shape="rect" id="Node000003" href="$structCD__Matrix_1_1Norm.html" title=" " alt="" coords="5,5,166,50"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="86,63,88,99,83,98,85,68"/>
-<area shape="rect" id="Node000004" href="$structCD__Matrix_1_1Matrix3x3T.html" title=" " alt="" coords="186,99,358,144"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="250,156,208,217,190,241,187,237,203,214,245,158"/>
-</map>
