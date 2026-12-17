@@ -1,0 +1,14 @@
+<map id="sch::STP_Torus" name="sch::STP_Torus">
+<area shape="rect" id="Node000001" title=" " alt="" coords="169,407,285,435"/>
+<area shape="rect" id="Node000002" href="$classsch_1_1STP__Feature.html" title=" " alt="" coords="5,239,137,267"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="95,276,217,405,212,408,92,280"/>
+<area shape="rect" id="Node000003" href="$structsch_1_1s__STP__Circle.html" title=" " alt="" coords="160,239,294,267"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="229,281,230,407,224,406,225,284"/>
+<area shape="rect" id="Node000004" href="$structCD__Matrix_1_1Vector3T.html" title=" " alt="" coords="224,99,379,144"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="274,154,266,169,247,207,234,240,229,237,242,205,261,167,270,158"/>
+<area shape="rect" id="Node000006" href="$structsch_1_1s__STP__VVR.html" title=" " alt="" coords="317,239,441,267"/>
+<area shape="poly" id="edge6_Node000006_Node000004" title=" " alt="" coords="330,154,340,167,361,205,376,240,371,238,356,207,335,169,329,159"/>
+<area shape="rect" id="Node000005" href="$structCD__Matrix_1_1Norm.html" title=" " alt="" coords="222,5,382,50"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="303,63,304,100,299,98,301,68"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="369,280,340,333,320,360,297,385,260,409,258,404,293,381,316,357,335,330,364,283"/>
+</map>

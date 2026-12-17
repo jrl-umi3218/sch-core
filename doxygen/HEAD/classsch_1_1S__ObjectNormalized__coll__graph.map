@@ -1,0 +1,13 @@
+<map id="sch::S_ObjectNormalized" name="sch::S_ObjectNormalized">
+<area shape="rect" id="Node000001" title=" " alt="" coords="648,65,831,93"/>
+<area shape="rect" id="Node000002" href="$classsch_1_1S__Object.html" title=" " alt="" coords="490,65,599,93"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="614,77,650,79,645,79,614,82"/>
+<area shape="rect" id="Node000003" href="$structsch_1_1__TimeStamp.html" title=" " alt="" coords="234,5,367,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="383,28,467,46,514,65,508,65,466,51,383,33"/>
+<area shape="rect" id="Node000004" href="$structCD__Matrix_1_1Matrix3x3T.html" title=" " alt="" coords="215,57,386,102"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="402,77,493,79,487,80,402,82"/>
+<area shape="rect" id="Node000005" href="$structCD__Matrix_1_1Vector3T.html" title=" " alt="" coords="224,126,378,171"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="392,127,466,107,507,94,512,93,467,112,394,132"/>
+<area shape="rect" id="Node000006" href="$structCD__Matrix_1_1Norm.html" title=" " alt="" coords="5,126,166,171"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="181,146,226,148,220,149,181,151"/>
+</map>
