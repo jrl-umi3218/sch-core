@@ -33,7 +33,7 @@ jobs:
         run: nix build -L .#sch-core.doc
       - name: Deploy Doxygen to GitHub Pages
         # Only run on master branch and for one configuration
-        if: matrix.os == 'ubuntu-latest' && matrix.extends == '' && github.ref == 'refs/head/master'
+        if: matrix.os == 'ubuntu-latest' && matrix.extends == '' && github.ref == 'refs/heads/master'
         uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
