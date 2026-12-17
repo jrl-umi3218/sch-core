@@ -30,7 +30,7 @@ jobs:
       - run: nix flake check -L
       - run: nix build -L ".#${{ matrix.extends }}"
       - name: Build documentation
-        if: matrix.os == 'ubuntu' && matrix.extends == ''
+        if: matrix.os == 'ubuntu-latest' && matrix.extends == ''
         run: nix build -L .#sch-core.doc
       - name: Deploy Doxygen to GitHub Pages
         # Only run on master branch and for one configuration
