@@ -418,11 +418,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797000474,
-        "narHash": "sha256-IlgTih1Wdi4I5Rk9YNWsVSyIEbpfLOE5O9i1KRSb88c=",
+        "lastModified": 1797000883,
+        "narHash": "sha256-KLOyc1ecyB6X/vEak8IXy/CSv8D4OlqzMbHK40RorQw=",
         "owner": "jrl-umi3218",
         "repo": "sch-shared-tests",
-        "rev": "9ecb03e9a906cf5e9d233ef4f77464253762504b",
+        "rev": "890488a7b96b317f26371b96978dfde6d09fc3bd",
         "type": "github"
       },
       "original": {
